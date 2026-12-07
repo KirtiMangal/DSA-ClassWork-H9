@@ -5,11 +5,11 @@ class Solution {
 
         int[] freq= new int[26];
 
-        for(char ch: s.toCharArray()){
+        for(char ch:s.toCharArray()){
             freq[ch-'a']++;
         }
 
-        for(char ch: t.toCharArray()){
+        for(char ch:t.toCharArray()){
             freq[ch-'a']--;
         }
 
