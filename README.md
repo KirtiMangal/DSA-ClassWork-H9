@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0079-word-search) |
 | [0169-majority-element](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0169-majority-element) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0048-rotate-image) |
 | [0079-word-search](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0200-number-of-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
