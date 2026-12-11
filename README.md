@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0451-sort-characters-by-frequency) |
+| [1143-longest-common-subsequence](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/1143-longest-common-subsequence) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0042-trapping-rain-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1143-longest-common-subsequence](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/1143-longest-common-subsequence) |
 ## Design
 |  |
 | ------- |
@@ -347,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/0743-network-delay-time) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/KirtiMangal/DSA-ClassWork-H9/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
